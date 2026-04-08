@@ -1,0 +1,26 @@
+{
+  "name": "expense-mng-infrastructure",
+  "version": "0.1.0",
+  "description": "AWS CDK infrastructure for expense management web application",
+  "main": "app.js",
+  "scripts": {
+    "build": "echo \"No build step required\"",
+    "watch": "echo \"No watch step required\"",
+    "test": "echo \"No test step required\""
+  },
+  "keywords": [
+    "aws",
+    "cdk",
+    "infrastructure"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "aws-cdk-lib": "^2.100.0",
+    "constructs": "^10.3.0",
+    "aws-cdk.aws-apigateway": "^2.100.0",
+    "aws-cdk.aws-cognito": "^2.100.0",
+    "aws-cdk.aws-lambda": "^2.100.0",
+    "aws-cdk.aws-dynamodb": "^2.100.0"
+  }
+}
